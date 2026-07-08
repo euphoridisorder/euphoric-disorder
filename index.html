@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIMPUL — Studio Pakaian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo">SIMPUL<span class="nav__dot">.</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Produk</a>
+      <a href="#artikel">Artikel</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="beranda">
+  <div class="hero__grommet hero__grommet--tl"></div>
+  <div class="hero__grommet hero__grommet--br"></div>
+  <div class="hero__inner">
+    <p class="eyebrow">Koleksi 2026 — Raw &amp; Utilitarian</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line">SIMPUL</span>
+    </h1>
+    <p class="hero__subtitle">Pakaian yang dijahit dari benang, keringat, dan cerita jalanan Jakarta.</p>
+    <div class="hero__cta">
+      <a href="#produk" class="btn btn--primary">Lihat Koleksi</a>
+      <a href="#tentang" class="btn btn--ghost">Baca Cerita Kami</a>
+    </div>
+    <p class="hero__meta">EST. 2019 · JAKARTA, INDONESIA</p>
+  </div>
+  <div class="hero__stitch" aria-hidden="true"></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="tentang">
+  <div class="about__inner">
+    <div class="about__visual">
+      <div class="about__swatch about__swatch--1"></div>
+      <div class="about__swatch about__swatch--2"></div>
+      <div class="about__tag">
+        <span class="about__tag-label">Bahan</span>
+        <span class="about__tag-value">100% Katun &amp; Kanvas Berat</span>
+      </div>
+    </div>
+    <div class="about__content">
+      <p class="eyebrow">Tentang Kami</p>
+      <h2 class="section-title">Setiap simpul menyatukan dua ujung benang<br>menjadi satu kekuatan.</h2>
+      <p class="about__text">
+        SIMPUL lahir tahun 2019 dari garasi kecil di Jakarta Selatan. Kami percaya pakaian yang baik dimulai dari
+        bahan yang jujur, jahitan yang rapi, dan cerita yang layak dipakai. Setiap koleksi kami dikerjakan bersama
+        penjahit lokal, menggunakan kain sisa produksi tekstil yang diolah ulang menjadi potongan utilitarian
+        untuk kehidupan sehari-hari.
+      </p>
+      <blockquote class="about__quote">
+        "Kami tidak membuat pakaian untuk dipajang di etalase. Kami membuat pakaian untuk dipakai sampai lusuh,
+        lalu dijahit lagi."
+        <cite>— Tim SIMPUL</cite>
+      </blockquote>
+      <div class="about__stats">
+        <div class="stat">
+          <span class="stat__num">2019</span>
+          <span class="stat__label">Tahun Berdiri</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">12.400+</span>
+          <span class="stat__label">Produk Terjual</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">86</span>
+          <span class="stat__label">Kota Pengiriman</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCT ===== -->
+<section class="product" id="produk">
+  <div class="product__header">
+    <p class="eyebrow">Koleksi Terbaru</p>
+    <h2 class="section-title">Produk Kami</h2>
+    <p class="product__intro">Enam potongan andalan musim ini — dibuat terbatas, dijahit untuk bertahan lama.</p>
+  </div>
+
+  <div class="product__grid" id="productGrid">
+    <!-- cards injected by JS -->
+  </div>
+</section>
+
+<!-- ===== ARTICLE ===== -->
+<section class="article" id="artikel">
+  <div class="article__header">
+    <p class="eyebrow">Jurnal</p>
+    <h2 class="section-title">Dari Jurnal Kami</h2>
+  </div>
+  <div class="article__grid" id="articleGrid">
+    <!-- cards injected by JS -->
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER STRIP ===== -->
+<section class="newsletter">
+  <div class="newsletter__inner">
+    <div>
+      <p class="eyebrow eyebrow--light">Jangan Sampai Ketinggalan</p>
+      <h3 class="newsletter__title">Dapatkan kabar koleksi &amp; jurnal baru langsung ke email kamu.</h3>
+    </div>
+    <form class="newsletter__form" id="newsletterForm">
+      <input type="email" placeholder="nama@email.com" required aria-label="Alamat email">
+      <button type="submit" class="btn btn--primary">Berlangganan</button>
+    </form>
+    <p class="newsletter__note" id="newsletterNote" role="status"></p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="kontak">
+  <div class="footer__stitch" aria-hidden="true"></div>
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo">SIMPUL<span class="nav__dot">.</span></p>
+      <p class="footer__blurb">Studio pakaian utilitarian asal Jakarta. Dijahit dengan hati, dipakai dengan cerita.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="TikTok">TT</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <span class="footer__col-title">Navigasi</span>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Produk</a>
+      <a href="#artikel">Artikel</a>
+    </div>
+
+    <div class="footer__col">
+      <span class="footer__col-title">Kontak</span>
+      <a href="mailto:halo@simpul.co.id">halo@simpul.co.id</a>
+      <a href="tel:+622112345678">(021) 1234-5678</a>
+      <span class="footer__plain">Jl. Kemang Raya No. 45, Jakarta Selatan</span>
+    </div>
+
+    <div class="footer__col footer__care" aria-label="Label perawatan">
+      <span class="footer__col-title">Label Perawatan</span>
+      <span class="footer__plain footer__mono">100% JUJUR · 0% BASA-BASI</span>
+      <span class="footer__plain footer__mono">CUCI DENGAN NIAT BAIK</span>
+      <span class="footer__plain footer__mono">JANGAN DI-DRY CLEAN HATI</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 SIMPUL Studio Pakaian. Semua hak dilindungi.</span>
+    <span>Dijahit dengan hati di Jakarta.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
